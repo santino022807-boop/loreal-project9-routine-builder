@@ -1,0 +1,26 @@
+PROJECT 9 — NO NEW SERVICES OR ACCOUNTS
+
+DOWNLOAD -> UNZIP -> OPEN folder "loreal-project9-routine-builder".
+
+GITHUB:
+Go to https://github.com/new
+New public repo name: loreal-project9-routine-builder
+In its empty Quick setup box click "uploading an existing file".
+Upload everything INSIDE the downloaded project folder.
+Click "Commit changes".
+Settings -> Pages -> Deploy from a branch -> main -> /(root) -> Save.
+Expected published URL:
+https://santino022807-boop.github.io/loreal-project9-routine-builder/
+
+CLOUDFLARE (EXISTING WORKER; NO NEW SECRET):
+Cloudflare dashboard -> Workers & Pages -> loreal-beauty-advisor -> Edit code.
+Paste the ENTIRE contents of this project's file:
+worker/RESOURCE_cloudflare-worker.js
+Then click "Deploy" in the code editor.
+DO NOT change OPENAI_API_KEY or ALLOWED_ORIGIN.
+
+Project 9 config.js ALREADY contains your correct public Worker URL.
+Test routine, follow-up, saved selections, search, RTL, and optional live search.
+Test Project 8 again too. Then copy the GitHub Pages URL into the assignment PDF.
+
+Full steps and technical notes are in README.md.

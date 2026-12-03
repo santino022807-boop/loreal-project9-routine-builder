@@ -1,0 +1,407 @@
+[
+  {
+    "id": "foaming-cleanser",
+    "brand": "CeraVe",
+    "name": "Foaming Facial Cleanser",
+    "category": "Cleanser",
+    "skinTypes": [
+      "Normal",
+      "Oily",
+      "Combination"
+    ],
+    "benefits": [
+      "Cleanses excess oil",
+      "Helps support skin barrier"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid",
+      "Niacinamide"
+    ],
+    "description": "A gentle foaming cleanser for normal to oily skin.",
+    "usage": "AM and/or PM, rinse off",
+    "url": "https://www.cerave.com/skincare/cleansers/foaming-facial-cleanser",
+    "color": "teal",
+    "shape": "pump"
+  },
+  {
+    "id": "hydrating-cleanser",
+    "brand": "CeraVe",
+    "name": "Hydrating Facial Cleanser",
+    "category": "Cleanser",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Sensitive"
+    ],
+    "benefits": [
+      "Gentle cleansing",
+      "Helps retain hydration"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid"
+    ],
+    "description": "A hydrating, non-foaming facial cleanser for normal to dry skin.",
+    "usage": "AM and/or PM, rinse off",
+    "url": "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser",
+    "color": "green",
+    "shape": "pump"
+  },
+  {
+    "id": "moisturizing-cream",
+    "brand": "CeraVe",
+    "name": "Moisturizing Cream",
+    "category": "Moisturizer",
+    "skinTypes": [
+      "Dry",
+      "Sensitive",
+      "Normal"
+    ],
+    "benefits": [
+      "Rich hydration",
+      "Helps restore protective barrier"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid"
+    ],
+    "description": "A rich, non-greasy moisturizing cream for dry to very dry skin.",
+    "usage": "AM and/or PM, after cleansing and serums",
+    "url": "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+    "color": "blue",
+    "shape": "jar"
+  },
+  {
+    "id": "am-spf-30",
+    "brand": "CeraVe",
+    "name": "AM Facial Moisturizing Lotion SPF 30",
+    "category": "Sunscreen",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination"
+    ],
+    "benefits": [
+      "Broad-spectrum SPF 30 protection",
+      "Daily hydration"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid",
+      "Niacinamide"
+    ],
+    "description": "Daytime facial moisturizer with broad-spectrum SPF 30 sunscreen.",
+    "usage": "AM, as last skincare step before makeup; reapply sunscreen per label",
+    "url": "https://www.cerave.com/skincare/moisturizers/am-facial-moisturizing-lotion-with-sunscreen",
+    "color": "green",
+    "shape": "pump"
+  },
+  {
+    "id": "pm-lotion",
+    "brand": "CeraVe",
+    "name": "PM Facial Moisturizing Lotion",
+    "category": "Moisturizer",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination",
+      "Oily"
+    ],
+    "benefits": [
+      "Lightweight night hydration",
+      "Skin-barrier support"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid",
+      "Niacinamide"
+    ],
+    "description": "Lightweight overnight facial moisturizer.",
+    "usage": "PM, after cleansing and serums",
+    "url": "https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion",
+    "color": "navy",
+    "shape": "pump"
+  },
+  {
+    "id": "retinol-serum",
+    "brand": "CeraVe",
+    "name": "Resurfacing Retinol Serum",
+    "category": "Treatment",
+    "skinTypes": [
+      "Normal",
+      "Oily",
+      "Combination"
+    ],
+    "benefits": [
+      "Improves look of post-acne marks",
+      "Refines texture"
+    ],
+    "ingredients": [
+      "Encapsulated retinol",
+      "Ceramides",
+      "Niacinamide"
+    ],
+    "description": "Retinol serum for uneven texture and the appearance of post-acne marks.",
+    "usage": "PM; introduce gradually; follow package directions; use daily SPF",
+    "url": "https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum",
+    "color": "teal",
+    "shape": "serum"
+  },
+  {
+    "id": "vitamin-c-serum",
+    "brand": "CeraVe",
+    "name": "Skin Renewing Vitamin C Serum",
+    "category": "Treatment",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination"
+    ],
+    "benefits": [
+      "Brightens appearance",
+      "Supports more even-looking tone"
+    ],
+    "ingredients": [
+      "10% Pure vitamin C",
+      "Ceramides",
+      "Hyaluronic acid"
+    ],
+    "description": "A lightweight 10% pure vitamin C serum for brighter-looking skin.",
+    "usage": "AM or PM, before moisturizer; follow package directions",
+    "url": "https://www.cerave.com/skincare/facial-serums/skin-renewing-vitamin-c-serum",
+    "color": "orange",
+    "shape": "serum"
+  },
+  {
+    "id": "daily-lotion",
+    "brand": "CeraVe",
+    "name": "Daily Moisturizing Lotion",
+    "category": "Moisturizer",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Sensitive"
+    ],
+    "benefits": [
+      "Lightweight hydration",
+      "Helps protect skin barrier"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid"
+    ],
+    "description": "Lightweight, oil-free moisturizer for face and body.",
+    "usage": "AM and/or PM, after cleansing",
+    "url": "https://www.cerave.com/skincare/moisturizers/daily-moisturizing-lotion",
+    "color": "blue",
+    "shape": "pump"
+  },
+  {
+    "id": "cream-foam-cleanser",
+    "brand": "CeraVe",
+    "name": "Hydrating Cream-to-Foam Cleanser",
+    "category": "Cleanser",
+    "skinTypes": [
+      "Normal",
+      "Dry"
+    ],
+    "benefits": [
+      "Gently removes makeup",
+      "Cleanses without stripping"
+    ],
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid"
+    ],
+    "description": "Cream cleanser that transforms into a soft foam when lathered.",
+    "usage": "AM and/or PM, rinse off",
+    "url": "https://www.cerave.com/skincare/cleansers/hydrating-cream-to-foam-cleanser",
+    "color": "green",
+    "shape": "pump"
+  },
+  {
+    "id": "garnier-micellar",
+    "brand": "Garnier",
+    "name": "SkinActive Micellar Cleansing Water All-in-1",
+    "category": "Cleanser",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Sensitive",
+      "Oily"
+    ],
+    "benefits": [
+      "Removes makeup",
+      "Gentle cleansing"
+    ],
+    "ingredients": [
+      "Micellar cleansing agents"
+    ],
+    "description": "Gentle micellar cleansing water that lifts away makeup, dirt and excess oil.",
+    "usage": "AM and/or PM, follow bottle instructions for application and rinsing",
+    "url": "https://www.garnierusa.com/about-our-brands/skin-care/micellar-cleansing-water/micellar-cleansing-water-all-in-1",
+    "color": "pink",
+    "shape": "pump"
+  },
+  {
+    "id": "garnier-micellar-vitc",
+    "brand": "Garnier",
+    "name": "SkinActive Micellar Cleansing Water with Vitamin C",
+    "category": "Cleanser",
+    "skinTypes": [
+      "Normal",
+      "Combination",
+      "Oily"
+    ],
+    "benefits": [
+      "Removes makeup",
+      "Refreshes skin"
+    ],
+    "ingredients": [
+      "Vitamin C"
+    ],
+    "description": "Micellar makeup-removing water designed to gently cleanse and refresh skin.",
+    "usage": "AM and/or PM, follow packaging directions",
+    "url": "https://www.garnierusa.com/about-our-brands/skin-care/micellar-cleansing-water/micellar-cleansing-water-with-vitamin-c/",
+    "color": "orange",
+    "shape": "pump"
+  },
+  {
+    "id": "loreal-ha-serum",
+    "brand": "L’Oréal Paris",
+    "name": "Revitalift 1.5% Pure Hyaluronic Acid Serum",
+    "category": "Treatment",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination"
+    ],
+    "benefits": [
+      "Hydration",
+      "Plumper-looking skin"
+    ],
+    "ingredients": [
+      "Hyaluronic acid"
+    ],
+    "description": "Lightweight hyaluronic acid face serum for hydration and plumper-looking skin.",
+    "usage": "AM and/or PM before moisturizer; follow label directions",
+    "url": "https://www.lorealparisusa.com/skin-care/face-serums/revitalift-derm-intensives-pure-hyaluronic-acid-serum",
+    "color": "pink",
+    "shape": "serum"
+  },
+  {
+    "id": "loreal-triple-power",
+    "brand": "L’Oréal Paris",
+    "name": "Revitalift Triple Power Anti-Aging Moisturizer",
+    "category": "Moisturizer",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination"
+    ],
+    "benefits": [
+      "Moisturizes",
+      "Improves look of firmness"
+    ],
+    "ingredients": [
+      "Hydrating ingredients"
+    ],
+    "description": "Face moisturizer formulated for hydration and improvement in the look of fine lines.",
+    "usage": "AM and/or PM after cleansing and serums; use separate daytime SPF",
+    "url": "https://www.lorealparisusa.com/skin-care/facial-moisturizers/revitalift-triple-power-anti-aging-moisturizer",
+    "color": "gold",
+    "shape": "jar"
+  },
+  {
+    "id": "loreal-triple-power-spf",
+    "brand": "L’Oréal Paris",
+    "name": "Revitalift Triple Power Moisturizer SPF 30",
+    "category": "Sunscreen",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination"
+    ],
+    "benefits": [
+      "Broad-spectrum SPF 30",
+      "Hydration"
+    ],
+    "ingredients": [
+      "Broad-spectrum sunscreen filters"
+    ],
+    "description": "Facial moisturizer combining broad-spectrum SPF 30 protection with hydration.",
+    "usage": "AM, sunscreen step; reapply as directed",
+    "url": "https://www.lorealparisusa.com/skin-care/facial-moisturizers/revitalift-triple-power-moisturizer-spf-30",
+    "color": "gold",
+    "shape": "pump"
+  },
+  {
+    "id": "laroche-toleriane",
+    "brand": "La Roche-Posay",
+    "name": "Toleriane Purifying Foaming Face Wash",
+    "category": "Cleanser",
+    "skinTypes": [
+      "Normal",
+      "Oily",
+      "Sensitive"
+    ],
+    "benefits": [
+      "Gentle cleansing",
+      "Removes excess oil"
+    ],
+    "ingredients": [
+      "Cleansing surfactants"
+    ],
+    "description": "Foaming facial cleanser for normal to oily skin, including sensitive skin.",
+    "usage": "AM and/or PM; rinse thoroughly",
+    "url": "https://www.laroche-posay.us/our-products/face/face-wash/toleriane-purifying-foaming-face-wash-tolerianepurifyingfoamingfacialwash.html",
+    "color": "blue",
+    "shape": "pump"
+  },
+  {
+    "id": "laroche-anthelios",
+    "brand": "La Roche-Posay",
+    "name": "Anthelios Melt-In Milk Sunscreen SPF 60",
+    "category": "Sunscreen",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Sensitive"
+    ],
+    "benefits": [
+      "Broad-spectrum SPF 60 protection"
+    ],
+    "ingredients": [
+      "Sunscreen UV filters"
+    ],
+    "description": "Broad-spectrum SPF 60 sunscreen with a melt-in milk texture for face and body.",
+    "usage": "AM, follow sunscreen label for amount, timing and reapplication",
+    "url": "https://www.laroche-posay.us/our-products/sun/body-sunscreen/anthelios-melt-in-milk-sunscreen-spf-60-antheliosmeltinmilk.html",
+    "color": "orange",
+    "shape": "pump"
+  },
+  {
+    "id": "lancome-genifique",
+    "brand": "Lancôme",
+    "name": "Advanced Génifique Face Serum",
+    "category": "Treatment",
+    "skinTypes": [
+      "Normal",
+      "Dry",
+      "Combination"
+    ],
+    "benefits": [
+      "Hydration",
+      "Improves appearance of radiance"
+    ],
+    "ingredients": [
+      "Hydrating serum ingredients"
+    ],
+    "description": "Facial serum intended to support a hydrated, more radiant-looking complexion.",
+    "usage": "AM and/or PM before moisturizer, following label directions",
+    "url": "https://www.lancome-usa.com/skincare/face-serum/advanced-genifique-face-serum/3614272623507.html",
+    "color": "gold",
+    "shape": "serum"
+  }
+]

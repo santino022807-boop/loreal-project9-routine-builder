@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ff003b" />
+  <meta name="description" content="A product-aware beauty routine builder for CeraVe, Garnier, L’Oréal Paris, Lancôme, and La Roche-Posay products." />
+  <title>L’Oréal Groupe | Skincare Routine Studio</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="announcement"><span class="sparkle">✦</span> EXPLORE THE ART OF PERSONALIZED SKINCARE <span class="sparkle">✦</span></div>
+  <header class="site-header">
+    <a href="#top" class="brand" aria-label="Back to top, L’Oréal Groupe Routine Studio">
+      <span class="brand-main">L’ORÉAL</span><span class="brand-small">GROUPE <span class="brand-rule"></span> ROUTINE STUDIO</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#products">Products</a><a href="#builder">My routine</a><a href="#chat">AI assistant</a>
+    </nav>
+    <a class="header-action" href="#builder">Build my routine <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE PERSONAL ROUTINE EDIT</p>
+          <h1>Your skin.<br/><em>Your rhythm.</em><br/>Your routine.</h1>
+          <p class="hero-description">Great skin starts with understanding what works for <i>you</i>. Explore real products from CeraVe, Garnier, L’Oréal Paris, Lancôme, and La Roche-Posay. Choose your favorites and create a routine that fits your goals.</p>
+          <div class="hero-actions"><a href="#products" class="btn btn-dark">Explore products <span aria-hidden="true">↗</span></a><a href="#how" class="text-link">How it works <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-proof"><div class="proof-mark">✳</div><div><b>Powered by thoughtful technology</b><span>Real products. A routine made for you.</span></div></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Decorative display of three skincare product bottles with leafy botanical shapes">
+          <div class="hero-circle circle-one"></div><div class="hero-circle circle-two"></div>
+          <div class="botanical botanical-left"><i></i><i></i><i></i><i></i></div><div class="botanical botanical-right"><i></i><i></i><i></i></div>
+          <div class="hero-plinth"></div>
+          <div class="hero-bottle hero-bottle-left"><div class="cap"></div><div class="bottle-label"><small>DERMATOLOGICAL SKINCARE</small><strong>CeraVe</strong><span>HYDRATING<br/>CLEANSER</span><b>HYDRATE + RESTORE</b></div></div>
+          <div class="hero-bottle hero-bottle-center"><div class="cap"></div><div class="bottle-label"><small>DERMATOLOGICAL SKINCARE</small><strong>CeraVe</strong><span>MOISTURIZING<br/>LOTION</span><b>PROTECT + NOURISH</b></div></div>
+          <div class="hero-jar"><div class="jar-lid"></div><div class="jar-label"><strong>CeraVe</strong><span>MOISTURIZING<br/>CREAM</span></div></div>
+          <div class="hero-art-note"><span>01 /</span> THE BEAUTY OF PERSONALIZATION</div>
+        </div>
+      </div>
+    </section>
+    <section class="how-it-works" id="how" aria-label="How it works">
+      <div class="how-title">A BETTER ROUTINE, <i>IN THREE STEPS.</i></div>
+      <div class="how-steps"><div><b>01</b><span>Discover real products</span></div><div><b>02</b><span>Make your selections</span></div><div><b>03</b><span>Ask AI for a routine</span></div></div>
+    </section>
+    <section class="products-section section-wrap" id="products">
+      <div class="section-topline"><span class="section-kicker">01 / THE COLLECTION</span><span class="section-kicker right">CURATED FOR YOU</span></div>
+      <div class="section-heading"><div><h2>Find your <em>essentials.</em></h2><p>Discover real skincare products across L’Oréal family brands. Click a card to add or remove it; open Details to learn more.</p></div><span id="product-count" class="product-count">17 PRODUCTS</span></div>
+      <div class="toolbar"><label class="search-shell"><span aria-hidden="true">⌕</span><span class="visually-hidden">Search products</span><input id="search" type="search" placeholder="Search products, ingredients, benefits..." autocomplete="off" /></label><label class="filter-shell">CATEGORY <select id="category" aria-label="Filter product category"><option value="All">All categories</option><option>Cleanser</option><option>Moisturizer</option><option>Sunscreen</option><option>Treatment</option></select></label><button type="button" id="direction-toggle" class="btn btn-outline direction-toggle" aria-pressed="false" title="Toggle right-to-left layout">RTL layout ↔</button></div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      <div class="show-more-wrap"><button id="show-more" class="btn btn-outline" type="button">View all products <span aria-hidden="true">↓</span></button></div>
+    </section>
+    <section class="builder-section" id="builder">
+      <div class="section-wrap">
+        <div class="section-topline light"><span class="section-kicker">02 / THE ROUTINE LAB</span><span class="section-kicker right">MADE FOR YOU</span></div>
+        <div class="builder-grid">
+          <div class="builder-intro"><h2>It's personal.<br/><em>It's yours.</em></h2><p>Tell us a little about your skin and let your product choices do the talking. Your personalized routine starts here.</p><div class="builder-decor">✳</div></div>
+          <div class="builder-panel">
+            <div class="builder-panel-head"><h3>Your selected products</h3><span class="count-pill" id="selected-count">0 SELECTED</span></div>
+            <div id="selected-items" class="selected-items" aria-live="polite"><p class="empty-copy">Your shelf is waiting. Select a product above to begin.</p></div><button id="clear-selected" type="button" class="mini-btn clear-selected" hidden>Clear all selections ×</button>
+            <div class="builder-divider"></div>
+            <div class="builder-inputs"><label for="skin-type">YOUR SKIN TYPE <span>(OPTIONAL)</span></label><select id="skin-type"><option>Not sure</option><option>Normal</option><option>Dry</option><option>Oily</option><option>Combination</option><option>Sensitive</option></select><span class="builder-label">WHAT WOULD YOU LIKE TO FOCUS ON? <span>(OPTIONAL)</span></span><div class="concern-grid" id="concerns"><label><input type="checkbox" value="Dryness" /> Dryness</label><label><input type="checkbox" value="Excess oil" /> Excess oil</label><label><input type="checkbox" value="Uneven texture" /> Uneven texture</label><label><input type="checkbox" value="Sensitive skin" /> Sensitive skin</label><label><input type="checkbox" value="Dullness" /> Dullness</label><label><input type="checkbox" value="Post-acne marks" /> Post-acne marks</label></div></div>
+            <button type="button" id="generate" class="btn btn-accent" disabled><span id="generate-text">✦ &nbsp; Generate my AI routine</span><span aria-hidden="true">↗</span></button>
+            <p class="builder-caption">AI routines use your existing Cloudflare Worker. Your API key is never exposed in this website.</p>
+          </div>
+        </div>
+        <section id="routine-result" class="routine-result" hidden aria-label="Your personalized routine"><div class="result-header"><div><span class="section-kicker">YOUR PERSONAL EDIT</span><h3>Your skincare routine</h3></div><div class="result-actions"><button type="button" id="copy-routine" class="mini-btn">Copy routine</button><button type="button" id="print-routine" class="mini-btn">Save as PDF ↗</button></div></div><div id="routine-status" class="routine-mode"></div><div id="routine-content" class="routine-content"></div></section>
+      </div>
+    </section>
+    <section class="chat-section section-wrap" id="chat"><div class="section-topline"><span class="section-kicker">03 / YOUR BEAUTY ASSISTANT</span><span class="section-kicker right">CONTINUE THE CONVERSATION</span></div><div class="chat-layout"><div class="chat-intro"><div class="chat-icon">✦</div><h2>Curious?<br/><em>Just ask.</em></h2><p>Wondering when to use a serum or whether a product fits your skin? Ask the assistant. It remembers your routine and keeps the conversation going.</p><div class="suggestion-list"><button class="suggestion" type="button">When should I apply these products? <span>↗</span></button><button class="suggestion" type="button">How do I layer my selected products? <span>↗</span></button><button class="suggestion" type="button">What should I use in the morning? <span>↗</span></button></div></div><div class="chat-box"><div class="chat-head"><span class="chat-avatar">✦</span><div><b>Routine Assistant</b><small><i class="online-dot"></i> Ready to help</small></div><span class="ai-label">AI ASSISTANT</span></div><div id="chat-messages" class="chat-messages" role="log" aria-live="polite"><div class="message assistant"><div class="message-author">ROUTINE ASSISTANT</div><div class="message-bubble">Hello! ✨ I'm your skincare guide. Select a few products and generate a routine, or ask me about the products in the collection.</div></div></div><label class="web-search-option"><input id="web-search" type="checkbox" /> Search the live web for current product information <small>(extra-credit option; API charges may apply)</small></label><form id="chat-form" class="chat-form"><label for="chat-input" class="visually-hidden">Your skincare question</label><input id="chat-input" maxlength="600" placeholder="Ask me about your skincare routine..." autocomplete="off" required /><button id="chat-send" type="submit" aria-label="Send message">↗</button></form><p class="chat-footnote">For education only, not medical advice. OpenAI powers live replies.</p></div></div></section>
+    <section class="closing"><p>RITUALS THAT FEEL LIKE YOU.</p><h2>Care for yourself, <i>beautifully.</i></h2><a class="btn btn-light" href="#products">Explore the collection <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand">L’ORÉAL<span>GROUPE / ROUTINE STUDIO</span></div><p>Independent educational portfolio demo. Not affiliated with or endorsed by L’Oréal or CeraVe. Product descriptions link to official brand pages.</p><span>MADE TO EXPLORE ✳</span></footer>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+</body>
+</html>
